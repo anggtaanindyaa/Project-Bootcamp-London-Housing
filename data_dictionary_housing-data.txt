@@ -1,0 +1,18 @@
+Target (Variabel Dependen)
+Kolom ini adalah variabel utama yang ingin dijelaskan atau diprediksi dalam analisis data perumahan.
+
+average_price: Harga rata-rata properti yang terjual di area geografis tertentu pada bulan observasi. Ini adalah metrik kunci pasar properti dan sering digunakan sebagai variabel target dalam pemodelan prediktif (misalnya, memprediksi harga rumah di masa depan). Tipe data yang diasumsikan adalah Numerik (Integer atau Float).
+
+
+Fitur (Variabel Independen)
+Kolom-kolom ini adalah variabel input yang digunakan untuk memengaruhi atau memprediksi target (average_price).
+
+date: Periode waktu (bulan dan tahun) saat observasi data dilakukan. Kolom ini penting untuk melacak tren harga dari waktu ke waktu (time series analysis). Tipe data yang diasumsikan adalah Tanggal atau String.
+
+area: Nama wilayah atau daerah geografis tempat properti berada (misalnya, city of london, england, atau wilayah administratif spesifik). Lokasi adalah salah satu faktor penentu harga properti. Tipe data yang diasumsikan adalah Kategorikal (String).
+
+code: Kode unik identifikasi geografis untuk setiap area (seringkali kode ONS di Inggris). Kode ini memberikan pengenal standar dan konsisten untuk keperluan data joining atau pemetaan. Tipe data yang diasumsikan adalah Kategorikal (String).
+
+houses_sold: Volume transaksi, yaitu jumlah total rumah yang berhasil dijual di area tersebut pada bulan observasi. Ini merupakan indikator aktivitas pasar, yang seringkali berkorelasi dengan permintaan. Tipe data yang diasumsikan adalah Numerik (Integer).
+
+no_of_crimes: Jumlah kasus kejahatan yang tercatat di area tersebut pada periode yang sama. Keamanan lingkungan adalah faktor sosio-ekonomi yang signifikan yang dapat memengaruhi daya tarik suatu lokasi dan nilai properti. Tipe data yang diasumsikan adalah Numerik (Integer). Perlu diperhatikan bahwa kolom ini kemungkinan memiliki nilai yang hilang (missing values) yang perlu dibersihkan.
